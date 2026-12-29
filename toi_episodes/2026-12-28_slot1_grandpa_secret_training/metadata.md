@@ -37,3 +37,7 @@ If your grandpa or grandma had been secretly training you for 12 years, what rid
 - Format: 1280×720 (16:9), 24 fps, H.264 / AAC 48 kHz
 - Target Loudness: -16.0 LUFS (2-pass EBU R128)
 - Source Benchmark: @TOI-Histoire #1 video (`Pzto4sN0fkM` — 41.8M views, 13.23× median)
+
+## Active Animated Master (v2 — True 24fps Character Motion)
+- **File:** `grandpa_secret_training_v2_animated_16x9.mp4` (62.99 MB, 1280×720, 24 fps, 18:49, -16.1 LUFS)
+- **Motion Engine:** Articulated 2D-character-in-3D-perspective Canvas rigs (`toi_engine/ep1_animator.html`) matching reference `PLCLZe3Wdm4` style: walk/run cycles, blinking, speech-RMS lip-sync mouths, swaying drawstrings, dynamic camera cuts, animated props/particles, and 569 bold outlined captions.
